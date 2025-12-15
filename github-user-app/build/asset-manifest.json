@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/parcijalni-ispit---ReactJS/static/css/main.e6c13ad2.css",
+    "main.js": "/parcijalni-ispit---ReactJS/static/js/main.7765d4cc.js",
+    "static/js/453.7e4c8eea.chunk.js": "/parcijalni-ispit---ReactJS/static/js/453.7e4c8eea.chunk.js",
+    "index.html": "/parcijalni-ispit---ReactJS/index.html",
+    "main.e6c13ad2.css.map": "/parcijalni-ispit---ReactJS/static/css/main.e6c13ad2.css.map",
+    "main.7765d4cc.js.map": "/parcijalni-ispit---ReactJS/static/js/main.7765d4cc.js.map",
+    "453.7e4c8eea.chunk.js.map": "/parcijalni-ispit---ReactJS/static/js/453.7e4c8eea.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7765d4cc.js"
+  ]
+}
